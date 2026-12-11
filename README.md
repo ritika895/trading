@@ -15,6 +15,15 @@ INDIQUANT is an independent research portfolio exploring market microstructure, 
 | [Jarvis FX](indiquant-research/Jarvis_Forex_Research/) | Chronological forex research |
 | [Legacy Gold ICT prototype](indiquant-research/legacy-gold-ict.pine) | Earlier TradingView indicator |
 
+## Market microstructure series
+
+- [RAR-005D: Order-book identification](market-microstructure/RAR_005D_Order_Book_Identification/) — mechanical attribution versus latent intent.
+- [RAR-005E: External anchors](market-microstructure/RAR_005E_External_Anchor_Study/) — event context and candidate clock alignment.
+- [RAR-005F: Synchronized liquidity](market-microstructure/RAR_005F_Synchronized_Liquidity_Study/) — single-event liquidity response on gold-linked crypto.
+- [RAR-005G: Multi-event replication](market-microstructure/RAR_005G_Multi_Event_Replication/) — five archived JOLTS releases with separate depth/volume measurements and missing-price sensitivity.
+
+These are exploratory, not evidence of a validated latent-intent classifier or profitability. Public-source datasets are referenced but are not redistributed.
+
 ## Evidence and limitations
 
 - Research 009 is exploratory: its historical holdout had been examined before, confidence intervals crossed zero, and gap losses exceeded intended risk.
