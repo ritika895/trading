@@ -2,6 +2,10 @@
 
 INDIQUANT is an independent research portfolio exploring market microstructure, portfolio construction, execution risk and strategy robustness. The repository contains original research code and historical experiments, not investment advice or a production trading service.
 
+## Featured engineering work
+
+**INDIQUANT V8** — local paper-research application with a React/TypeScript frontend and Python/SQLite backend. Existing fixture-based unit tests were run in an isolated copy on 2026-12-11: **23 passed**. Coverage includes risk gates, sizing, simulated fill handling, stale data, clock normalization, restart recovery and backtest calculations. This verifies specific software behavior, not trading profitability. Full implementation is not included in this public snapshot.
+
 ## Research projects
 
 | Project | Focus |
