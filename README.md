@@ -13,6 +13,8 @@ INDIQUANT is an independent research portfolio exploring market microstructure, 
 | [Gap 010G](indiquant-research/INDIQUANT-V9-Gap-010G/) | Gap-risk and guard-engine research |
 | [Research 010](indiquant-research/INDIQUANT-V9-Research-010/) | Replay, gap forensics, verification and dashboard |
 | [Jarvis FX](indiquant-research/Jarvis_Forex_Research/) | Chronological forex research |
+| [Jarvis Institutional V6](indiquant-research/Jarvis-Institutional-V6/) | Risk controls, paper-trade components, tests and mechanics results |
+| [Gold Hermes](indiquant-research/Gold-Hermes/) | Earlier PAXG backtests, cost audits, walk-forward research and simulated execution tests |
 | [Legacy Gold ICT prototype](indiquant-research/legacy-gold-ict.pine) | Earlier TradingView indicator |
 
 ## Market microstructure series

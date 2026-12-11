@@ -1,0 +1,126 @@
+{
+  "tests": [
+    {
+      "variant": "baseline",
+      "split": "development",
+      "trades": 47,
+      "net": 511.82,
+      "pf": 1.969,
+      "dd": 117.21
+    },
+    {
+      "variant": "baseline",
+      "split": "holdout",
+      "trades": 28,
+      "net": 338.23,
+      "pf": 2.195,
+      "dd": 105.87
+    },
+    {
+      "variant": "tpo_acceptance",
+      "split": "development",
+      "trades": 28,
+      "net": 225.74,
+      "pf": 1.791,
+      "dd": 97.78
+    },
+    {
+      "variant": "tpo_acceptance",
+      "split": "holdout",
+      "trades": 13,
+      "net": 31.31,
+      "pf": 1.201,
+      "dd": 69.49
+    },
+    {
+      "variant": "tpo_poc_migration",
+      "split": "development",
+      "trades": 14,
+      "net": 346.67,
+      "pf": 5.933,
+      "dd": 23.94
+    },
+    {
+      "variant": "tpo_poc_migration",
+      "split": "holdout",
+      "trades": 10,
+      "net": 279.8,
+      "pf": 4.498,
+      "dd": 41.29
+    }
+  ],
+  "stress": [
+    {
+      "variant": "baseline",
+      "extra_cost": 0,
+      "observations": 28,
+      "dd95": 182.19,
+      "over250_pct": 0.31,
+      "loss_pct": 9.23
+    },
+    {
+      "variant": "baseline",
+      "extra_cost": 2,
+      "observations": 28,
+      "dd95": 222.18,
+      "over250_pct": 2.1,
+      "loss_pct": 13.96
+    },
+    {
+      "variant": "baseline",
+      "extra_cost": 5,
+      "observations": 28,
+      "dd95": 291.14,
+      "over250_pct": 10.78,
+      "loss_pct": 23.06
+    },
+    {
+      "variant": "tpo_acceptance",
+      "extra_cost": 0,
+      "observations": 13,
+      "dd95": 136.7,
+      "over250_pct": 0.0,
+      "loss_pct": 36.53
+    },
+    {
+      "variant": "tpo_acceptance",
+      "extra_cost": 2,
+      "observations": 13,
+      "dd95": 158.98,
+      "over250_pct": 0.0,
+      "loss_pct": 47.58
+    },
+    {
+      "variant": "tpo_acceptance",
+      "extra_cost": 5,
+      "observations": 13,
+      "dd95": 192.76,
+      "over250_pct": 0.15,
+      "loss_pct": 64.07
+    },
+    {
+      "variant": "tpo_poc_migration",
+      "extra_cost": 0,
+      "observations": 10,
+      "dd95": 62.12,
+      "over250_pct": 0.0,
+      "loss_pct": 5.13
+    },
+    {
+      "variant": "tpo_poc_migration",
+      "extra_cost": 2,
+      "observations": 10,
+      "dd95": 69.58,
+      "over250_pct": 0.0,
+      "loss_pct": 4.9
+    },
+    {
+      "variant": "tpo_poc_migration",
+      "extra_cost": 5,
+      "observations": 10,
+      "dd95": 89.55,
+      "over250_pct": 0.0,
+      "loss_pct": 9.38
+    }
+  ]
+}

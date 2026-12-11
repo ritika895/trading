@@ -1,0 +1,40 @@
+PAXG-USDT H1 TRAINING-ONLY RESEARCH REPORT
+Source: public CoinDCX market-data candles; no API keys or orders.
+Candles: total=36570, training=21942, validation=7314, test=7314 (not evaluated)
+Training range: 2022-07-06T16:00:00+00:00 to 2025-01-07T04:00:00+00:00
+Cost reference: fee=0.01%/side, base slippage=0.01%/side, stress slippage=0.02%/side
+
+ATR / price distribution
+ATR14/close: median=0.259%, average=0.291%, p90=0.441%, max=7.005%
+hourly high-low/close: median=0.234%, average=0.290%, p90=0.517%, max=32.647%
+
+Typical absolute price movement
+1h: median=0.078%, average=0.117%, p90=0.256%, max=19.833%
+3h: median=0.118%, average=0.186%, p90=0.412%, max=19.732%
+6h: median=0.168%, average=0.255%, p90=0.566%, max=20.437%
+12h: median=0.236%, average=0.354%, p90=0.801%, max=21.769%
+24h: median=0.352%, average=0.511%, p90=1.151%, max=22.760%
+
+Trend persistence
+Continuation after first-hour direction over next 3h: 42.747%
+Continuation after first-hour direction over next 6h: 44.843%
+Continuation after first-hour direction over next 12h: 45.914%
+Continuation after first-hour direction over next 24h: 47.617%
+
+24-hour maximum excursions from hourly close
+MFE: median=0.485%, average=0.704%, p90=1.397%, max=41.599%
+MAE: median=0.446%, average=0.597%, p90=1.240%, max=16.865%
+
+Meaningful liquidity sweeps
+10-hour prior-range sweep-and-close-back events: 2354 / 21932 (10.733%)
+
+Economic interpretation
+The round-trip reference hurdle is approximately 0.04%: 0.02% fees plus 0.02% base slippage.
+Movement distributions should be compared with this hurdle and with stop/target distances; no parameter was optimized.
+A persistence rate above 50% supports continuation; a rate below 50% supports reversal, subject to costs and sample size.
+
+Recommended H1 hypotheses (at most three; not backtested)
+1. Volatility-gated trend continuation: trade only when ATR14/price is materially above its training median, with a multi-hour continuation filter. The aim is to seek moves comfortably larger than the 0.04% round-trip hurdle.
+2. Range-bound liquidity-sweep reversal: fade only confirmed sweeps that close back inside a prior range during lower-persistence regimes. The edge must target a mean reversion move larger than costs.
+3. Breakout retest continuation: require a prior-range breakout followed by a successful retest, then target the observed 6h-24h movement distribution. This reduces entries whose expected movement is too small to pay costs.
+No hypothesis was optimized or backtested in this stage. No conclusion is made about validation or test performance.

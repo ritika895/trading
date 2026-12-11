@@ -1,0 +1,134 @@
+[
+  {
+    "model": "vsa",
+    "split": "development",
+    "extra_cost": 0,
+    "trades": 28,
+    "net": 513.87,
+    "conservative_envelope_dd": 124.78,
+    "worst_floating": 71.02,
+    "shield_envelope_events": 1,
+    "drawdown_envelope_over250": false
+  },
+  {
+    "model": "vsa",
+    "split": "development",
+    "extra_cost": 2,
+    "trades": 28,
+    "net": 457.87,
+    "conservative_envelope_dd": 130.78,
+    "worst_floating": 73.02,
+    "shield_envelope_events": 1,
+    "drawdown_envelope_over250": false
+  },
+  {
+    "model": "vsa",
+    "split": "development",
+    "extra_cost": 5,
+    "trades": 28,
+    "net": 373.87,
+    "conservative_envelope_dd": 140.7,
+    "worst_floating": 76.02,
+    "shield_envelope_events": 1,
+    "drawdown_envelope_over250": false
+  },
+  {
+    "model": "vsa",
+    "split": "holdout",
+    "extra_cost": 0,
+    "trades": 19,
+    "net": 373.2,
+    "conservative_envelope_dd": 220.08,
+    "worst_floating": 62.28,
+    "shield_envelope_events": 1,
+    "drawdown_envelope_over250": false
+  },
+  {
+    "model": "vsa",
+    "split": "holdout",
+    "extra_cost": 2,
+    "trades": 19,
+    "net": 335.2,
+    "conservative_envelope_dd": 220.08,
+    "worst_floating": 64.28,
+    "shield_envelope_events": 1,
+    "drawdown_envelope_over250": false
+  },
+  {
+    "model": "vsa",
+    "split": "holdout",
+    "extra_cost": 5,
+    "trades": 19,
+    "net": 278.2,
+    "conservative_envelope_dd": 220.08,
+    "worst_floating": 67.28,
+    "shield_envelope_events": 1,
+    "drawdown_envelope_over250": false
+  },
+  {
+    "model": "migration",
+    "split": "development",
+    "extra_cost": 0,
+    "trades": 11,
+    "net": 344.64,
+    "conservative_envelope_dd": 90.54,
+    "worst_floating": 39.02,
+    "shield_envelope_events": 0,
+    "drawdown_envelope_over250": false
+  },
+  {
+    "model": "migration",
+    "split": "development",
+    "extra_cost": 2,
+    "trades": 11,
+    "net": 322.64,
+    "conservative_envelope_dd": 90.54,
+    "worst_floating": 41.02,
+    "shield_envelope_events": 0,
+    "drawdown_envelope_over250": false
+  },
+  {
+    "model": "migration",
+    "split": "development",
+    "extra_cost": 5,
+    "trades": 11,
+    "net": 289.64,
+    "conservative_envelope_dd": 90.54,
+    "worst_floating": 44.02,
+    "shield_envelope_events": 0,
+    "drawdown_envelope_over250": false
+  },
+  {
+    "model": "migration",
+    "split": "holdout",
+    "extra_cost": 0,
+    "trades": 7,
+    "net": 249.05,
+    "conservative_envelope_dd": 220.08,
+    "worst_floating": 62.28,
+    "shield_envelope_events": 1,
+    "drawdown_envelope_over250": false
+  },
+  {
+    "model": "migration",
+    "split": "holdout",
+    "extra_cost": 2,
+    "trades": 7,
+    "net": 235.05,
+    "conservative_envelope_dd": 220.08,
+    "worst_floating": 64.28,
+    "shield_envelope_events": 1,
+    "drawdown_envelope_over250": false
+  },
+  {
+    "model": "migration",
+    "split": "holdout",
+    "extra_cost": 5,
+    "trades": 7,
+    "net": 214.05,
+    "conservative_envelope_dd": 220.08,
+    "worst_floating": 67.28,
+    "shield_envelope_events": 1,
+    "drawdown_envelope_over250": false
+  }
+]

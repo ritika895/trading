@@ -1,0 +1,113 @@
+{
+  "coverage": 0.9299529010922938,
+  "results": [
+    {
+      "base": "vsa",
+      "filter": "none",
+      "split": "development",
+      "trades": 47,
+      "net": 511.82,
+      "pf": 1.969,
+      "dd": 117.21
+    },
+    {
+      "base": "vsa",
+      "filter": "none",
+      "split": "holdout",
+      "trades": 28,
+      "net": 338.23,
+      "pf": 2.195,
+      "dd": 105.87
+    },
+    {
+      "base": "vsa",
+      "filter": "usd_direction",
+      "split": "development",
+      "trades": 28,
+      "net": 513.87,
+      "pf": 3.007,
+      "dd": 72.08
+    },
+    {
+      "base": "vsa",
+      "filter": "usd_direction",
+      "split": "holdout",
+      "trades": 19,
+      "net": 373.2,
+      "pf": 3.667,
+      "dd": 55.5
+    },
+    {
+      "base": "vsa",
+      "filter": "usd_breadth",
+      "split": "development",
+      "trades": 26,
+      "net": 429.4,
+      "pf": 2.838,
+      "dd": 72.08
+    },
+    {
+      "base": "vsa",
+      "filter": "usd_breadth",
+      "split": "holdout",
+      "trades": 11,
+      "net": 353.24,
+      "pf": 5.722,
+      "dd": 37.78
+    },
+    {
+      "base": "migration",
+      "filter": "none",
+      "split": "development",
+      "trades": 14,
+      "net": 346.67,
+      "pf": 5.933,
+      "dd": 23.94
+    },
+    {
+      "base": "migration",
+      "filter": "none",
+      "split": "holdout",
+      "trades": 10,
+      "net": 279.8,
+      "pf": 4.498,
+      "dd": 41.29
+    },
+    {
+      "base": "migration",
+      "filter": "usd_direction",
+      "split": "development",
+      "trades": 11,
+      "net": 344.64,
+      "pf": 8.437,
+      "dd": 23.44
+    },
+    {
+      "base": "migration",
+      "filter": "usd_direction",
+      "split": "holdout",
+      "trades": 7,
+      "net": 249.05,
+      "pf": 7.435,
+      "dd": 28.66
+    },
+    {
+      "base": "migration",
+      "filter": "usd_breadth",
+      "split": "development",
+      "trades": 11,
+      "net": 344.64,
+      "pf": 8.437,
+      "dd": 23.44
+    },
+    {
+      "base": "migration",
+      "filter": "usd_breadth",
+      "split": "holdout",
+      "trades": 4,
+      "net": 238.76,
+      "pf": 15.286,
+      "dd": 16.71
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+# Gold Hermes
+Earlier PAXG research with historical backtests, training-only reports, transaction-cost audits, walk-forward code, risk controls and simulation tests. The dated project status is an archived snapshot, not a current production status. Raw data, private configuration, live gateways and some dependencies are excluded. These are research artifacts, not demonstrated current profitability.
