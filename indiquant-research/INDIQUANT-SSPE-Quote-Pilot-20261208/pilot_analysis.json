@@ -1,0 +1,52 @@
+{
+  "ticks": 1497435,
+  "nonempty_M15_intervals": 440,
+  "same_millisecond_adjacent_ticks": 241,
+  "max_within_day_quote_gap_seconds": 37.35,
+  "M15_p95_spread_median": 0.15000000000009095,
+  "M15_p95_spread_95th_percentile": 0.2300000000000182,
+  "max_observed_spread": 38.32999999999993,
+  "median_ticks_per_M15": 3284.0,
+  "largest_spread_intervals": [
+    {
+      "utc_epoch": 1796605200,
+      "ticks": 3536,
+      "median_spread": 0.8800000000001091,
+      "p95_spread": 7.029999999999859,
+      "max_spread": 23.079999999999927,
+      "mid_range": 22.984999999999673
+    },
+    {
+      "utc_epoch": 1796346000,
+      "ticks": 1547,
+      "median_spread": 0.9299999999998363,
+      "p95_spread": 1.466999999999869,
+      "max_spread": 14.4399999999996,
+      "mid_range": 10.664999999999964
+    },
+    {
+      "utc_epoch": 1796259600,
+      "ticks": 1825,
+      "median_spread": 0.7100000000000364,
+      "p95_spread": 1.2000000000001818,
+      "max_spread": 6.769999999999982,
+      "mid_range": 7.424999999999272
+    },
+    {
+      "utc_epoch": 1796173200,
+      "ticks": 2671,
+      "median_spread": 0.7399999999997817,
+      "p95_spread": 1.199999999999818,
+      "max_spread": 38.32999999999993,
+      "mid_range": 20.21499999999969
+    },
+    {
+      "utc_epoch": 1796398200,
+      "ticks": 4382,
+      "median_spread": 0.15000000000009095,
+      "p95_spread": 1.199999999999818,
+      "max_spread": 1.5,
+      "mid_range": 74.88499999999976
+    }
+  ]
+}

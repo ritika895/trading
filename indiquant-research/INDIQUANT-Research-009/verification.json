@@ -1,0 +1,16 @@
+{
+  "verified": true,
+  "records": 1539,
+  "groups": 16,
+  "source_hashes_match": true,
+  "causal_timing": true,
+  "no_overlapping_positions": true,
+  "risk_budget_checks": true,
+  "strict_screen": {
+    "A": false,
+    "B": true,
+    "C": false,
+    "D": false
+  },
+  "note": "Loss can exceed planned risk due to price gaps. This is not quote-level validation."
+}

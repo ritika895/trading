@@ -1,96 +1,31 @@
-//@version=6
-indicator("Gold ICT Pro v0.1.0", shorttitle="Gold ICT Pro", overlay=true, max_labels_count=500, max_lines_count=500)
+# Ritika | Quantitative research and engineering
 
-//====================================================
-// VERSION
-//====================================================
-var string VERSION = "v0.1.0"
+INDIQUANT is an independent research portfolio exploring market microstructure, portfolio construction, execution risk and strategy robustness. The repository contains original research code and historical experiments, not investment advice or a production trading service.
 
-//====================================================
-// INPUTS
-//====================================================
-groupGeneral = "General Settings"
+## Research projects
 
-showTrend = input.bool(true, "Show 1H Trend", group=groupGeneral)
-showSessions = input.bool(true, "Show Sessions", group=groupGeneral)
-showInfo = input.bool(true, "Show Information Table", group=groupGeneral)
+| Project | Focus |
+| --- | --- |
+| [Research 009](indiquant-research/INDIQUANT-Research-009/) | Portfolio model comparison, holdout limitations and statistical uncertainty |
+| [Reliability V2](indiquant-research/INDIQUANT-Reliability-20261209/) | Causal quote replay, timestamp validation and forward-test gates |
+| [SSPE quote pilot](indiquant-research/INDIQUANT-SSPE-Quote-Pilot-20261208/) | Exploratory quote analysis |
+| [V9 execution overlay](indiquant-research/INDIQUANT-V9-Execution-Overlay/) | Execution-risk experiments |
+| [Gap 010G](indiquant-research/INDIQUANT-V9-Gap-010G/) | Gap-risk and guard-engine research |
+| [Research 010](indiquant-research/INDIQUANT-V9-Research-010/) | Replay, gap forensics, verification and dashboard |
+| [Jarvis FX](indiquant-research/Jarvis_Forex_Research/) | Chronological forex research |
+| [Legacy Gold ICT prototype](indiquant-research/legacy-gold-ict.pine) | Earlier TradingView indicator |
 
-//====================================================
-// GOLD CHECK
-//====================================================
-isGold =
-     str.contains(syminfo.ticker, "XAU") or
-     str.contains(syminfo.ticker, "GOLD")
+## Evidence and limitations
 
-bgcolor(not isGold ? color.new(color.red, 85) : na)
+- Research 009 is exploratory: its historical holdout had been examined before, confidence intervals crossed zero, and gap losses exceeded intended risk.
+- Reliability V2 used 1,497,435 historical quotes but produced only eight simulated trades. This is insufficient evidence for deployment.
+- Quote simulations do not establish actual fills, market impact or live profitability.
+- Results and verification files are preserved as research snapshots; the release does not claim fresh independent reproduction.
+- Raw broker data, local credentials, private configurations and live execution components are omitted. Some scripts require locally supplied data or dependencies and are not standalone.
+- [File inventory](indiquant-research/FILES.txt)
 
-if not isGold
-    label.new(
-         bar_index,
-         high,
-         "⚠ This indicator is designed for XAUUSD only.",
-         style=label.style_label_down,
-         color=color.red,
-         textcolor=color.white)
+## Collaboration
 
-//====================================================
-// MULTI TIMEFRAME DATA
-//====================================================
-htfClose = request.security(syminfo.tickerid, "60", close)
-htfEMA50 = request.security(syminfo.tickerid, "60", ta.ema(close, 50))
-htfEMA200 = request.security(syminfo.tickerid, "60", ta.ema(close, 200))
+Research questions, reproducibility feedback and methodological criticism are welcome. Begin with a narrowly scoped experiment and distinguish exploratory evidence from genuinely unseen-data validation.
 
-//====================================================
-// TREND ENGINE (Temporary)
-//====================================================
-trend =
-     htfEMA50 > htfEMA200 ? 1 :
-     htfEMA50 < htfEMA200 ? -1 : 0
-
-trendText =
-     trend == 1 ? "Bullish" :
-     trend == -1 ? "Bearish" :
-     "Neutral"
-
-trendColor =
-     trend == 1 ? color.lime :
-     trend == -1 ? color.red :
-     color.orange
-
-//====================================================
-// SESSION FILTER
-//====================================================
-londonSession = not na(time(timeframe.period, "0800-1100"))
-newYorkSession = not na(time(timeframe.period, "1330-1630"))
-
-sessionText =
-     londonSession ? "London" :
-     newYorkSession ? "New York" :
-     "Off Session"
-
-//====================================================
-// INFO TABLE
-//====================================================
-var table info = table.new(position.top_right, 2, 5, border_width=1)
-
-if barstate.islast and showInfo
-    table.cell(info, 0, 0, "Gold ICT Pro")
-    table.cell(info, 1, 0, VERSION)
-
-    table.cell(info, 0, 1, "Trend")
-    table.cell(info, 1, 1, trendText, text_color=trendColor)
-
-    table.cell(info, 0, 2, "Session")
-    table.cell(info, 1, 2, sessionText)
-
-    table.cell(info, 0, 3, "Symbol")
-    table.cell(info, 1, 3, syminfo.ticker)
-
-    table.cell(info, 0, 4, "Status")
-    table.cell(info, 1, 4, isGold ? "Ready" : "Wrong Symbol")
-
-//====================================================
-// PLOTS
-//====================================================
-plot(showTrend ? htfEMA50 : na, title="HTF EMA 50")
-plot(showTrend ? htfEMA200 : na, title="HTF EMA 200")
+Research only. No live-order execution is enabled by this public portfolio.

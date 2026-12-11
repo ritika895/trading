@@ -1,0 +1,778 @@
+{
+  "archive_bars": 29937,
+  "archive_start": "2025-08-07T16:00:00+00:00",
+  "archive_end": "2026-11-24T17:00:00+00:00",
+  "trades": 532,
+  "holdout_start": "2026-07-03T18:30:00+00:00",
+  "folds": [
+    {
+      "start": "2026-07-03T18:30:00+00:00",
+      "end": "2026-08-02T18:30:00+00:00",
+      "scores": {
+        "accept": {
+          "n": 60,
+          "price_pf": 1.0252662090059856,
+          "price_expectancy_bps": 0.3432609753111909,
+          "net_r_expectancy": 0.12352598221869188,
+          "lower95_bps": -7.362452585239045,
+          "days": 52
+        },
+        "failed": {
+          "n": 125,
+          "price_pf": 0.7696175636838933,
+          "price_expectancy_bps": -3.5806259538464422,
+          "net_r_expectancy": -0.15312064348575669,
+          "lower95_bps": -9.383612471868007,
+          "days": 90
+        },
+        "rotation": {
+          "n": 29,
+          "price_pf": 0.609511341555921,
+          "price_expectancy_bps": -3.361709397730063,
+          "net_r_expectancy": -0.36516926211565603,
+          "lower95_bps": -8.836703804305731,
+          "days": 27
+        }
+      },
+      "regime_scores": {
+        "accept|trend_highvol": {
+          "n": 0,
+          "price_pf": null,
+          "price_expectancy_bps": null,
+          "net_r_expectancy": null,
+          "lower95_bps": null,
+          "days": 0
+        },
+        "accept|trend_normal": {
+          "n": 1,
+          "price_pf": null,
+          "price_expectancy_bps": 33.85518461344985,
+          "net_r_expectancy": 2.1899280575543183,
+          "lower95_bps": 33.85518461344985,
+          "days": 1
+        },
+        "accept|range_highvol": {
+          "n": 1,
+          "price_pf": 0.0,
+          "price_expectancy_bps": -41.584844634400795,
+          "net_r_expectancy": -1.0,
+          "lower95_bps": -41.584844634400795,
+          "days": 1
+        },
+        "accept|range_normal": {
+          "n": 58,
+          "price_pf": 1.0366167624207077,
+          "price_expectancy_bps": 0.48836756102797235,
+          "net_r_expectancy": 0.1072694978546068,
+          "lower95_bps": -7.231368171831067,
+          "days": 50
+        },
+        "failed|trend_highvol": {
+          "n": 1,
+          "price_pf": 0.0,
+          "price_expectancy_bps": -33.3177609785093,
+          "net_r_expectancy": -1.0,
+          "lower95_bps": -33.3177609785093,
+          "days": 1
+        },
+        "failed|trend_normal": {
+          "n": 3,
+          "price_pf": 1.3503226072585623,
+          "price_expectancy_bps": 7.059553409861607,
+          "net_r_expectancy": 0.5964912280702149,
+          "lower95_bps": -32.104542771873874,
+          "days": 3
+        },
+        "failed|range_highvol": {
+          "n": 6,
+          "price_pf": 1.1349857970570338,
+          "price_expectancy_bps": 1.763991323696327,
+          "net_r_expectancy": 0.05505569837188403,
+          "lower95_bps": -17.894253666335796,
+          "days": 6
+        },
+        "failed|range_normal": {
+          "n": 115,
+          "price_pf": 0.7480923333545348,
+          "price_expectancy_bps": -3.8784616645570327,
+          "net_r_expectancy": -0.1761729418274916,
+          "lower95_bps": -10.1049534791269,
+          "days": 83
+        },
+        "rotation|trend_highvol": {
+          "n": 0,
+          "price_pf": null,
+          "price_expectancy_bps": null,
+          "net_r_expectancy": null,
+          "lower95_bps": null,
+          "days": 0
+        },
+        "rotation|trend_normal": {
+          "n": 0,
+          "price_pf": null,
+          "price_expectancy_bps": null,
+          "net_r_expectancy": null,
+          "lower95_bps": null,
+          "days": 0
+        },
+        "rotation|range_highvol": {
+          "n": 3,
+          "price_pf": 0.0,
+          "price_expectancy_bps": -5.361777644757098,
+          "net_r_expectancy": -0.6863557858376229,
+          "lower95_bps": -8.289265613574917,
+          "days": 3
+        },
+        "rotation|range_normal": {
+          "n": 26,
+          "price_pf": 0.651485817077872,
+          "price_expectancy_bps": -3.1309322923038665,
+          "net_r_expectancy": -0.32810927860927525,
+          "lower95_bps": -9.06117922908417,
+          "days": 24
+        }
+      },
+      "baseline": {
+        "n": 39,
+        "price_pf": 1.1953100475026577,
+        "price_expectancy_bps": 1.9285776743642034,
+        "net_r_expectancy": 0.12389762673593724,
+        "lower95_bps": -5.482251887318358,
+        "days": 19
+      },
+      "selected": {
+        "n": 0,
+        "price_pf": null,
+        "price_expectancy_bps": null,
+        "net_r_expectancy": null,
+        "lower95_bps": null,
+        "days": 0
+      }
+    },
+    {
+      "start": "2026-08-02T18:30:00+00:00",
+      "end": "2026-09-01T18:30:00+00:00",
+      "scores": {
+        "accept": {
+          "n": 62,
+          "price_pf": 1.433262087422273,
+          "price_expectancy_bps": 5.091879466294723,
+          "net_r_expectancy": 0.3469667909434887,
+          "lower95_bps": -2.128599748267617,
+          "days": 55
+        },
+        "failed": {
+          "n": 126,
+          "price_pf": 0.725579729343335,
+          "price_expectancy_bps": -4.2637688794280155,
+          "net_r_expectancy": -0.20446868212336883,
+          "lower95_bps": -10.867682498958628,
+          "days": 88
+        },
+        "rotation": {
+          "n": 35,
+          "price_pf": 0.652630621218349,
+          "price_expectancy_bps": -3.2967905450859143,
+          "net_r_expectancy": -0.39607144208123896,
+          "lower95_bps": -9.266731706584093,
+          "days": 33
+        }
+      },
+      "regime_scores": {
+        "accept|trend_highvol": {
+          "n": 0,
+          "price_pf": null,
+          "price_expectancy_bps": null,
+          "net_r_expectancy": null,
+          "lower95_bps": null,
+          "days": 0
+        },
+        "accept|trend_normal": {
+          "n": 1,
+          "price_pf": null,
+          "price_expectancy_bps": 33.85518461344985,
+          "net_r_expectancy": 2.1899280575543183,
+          "lower95_bps": 33.85518461344985,
+          "days": 1
+        },
+        "accept|range_highvol": {
+          "n": 1,
+          "price_pf": 0.0,
+          "price_expectancy_bps": -41.584844634400795,
+          "net_r_expectancy": -1.0,
+          "lower95_bps": -41.584844634400795,
+          "days": 1
+        },
+        "accept|range_normal": {
+          "n": 60,
+          "price_pf": 1.470735662038135,
+          "price_expectancy_bps": 5.39043644885373,
+          "net_r_expectancy": 0.338700216349033,
+          "lower95_bps": -2.7167634295671474,
+          "days": 53
+        },
+        "failed|trend_highvol": {
+          "n": 1,
+          "price_pf": 0.0,
+          "price_expectancy_bps": -33.3177609785093,
+          "net_r_expectancy": -1.0,
+          "lower95_bps": -33.3177609785093,
+          "days": 1
+        },
+        "failed|trend_normal": {
+          "n": 2,
+          "price_pf": 0.0,
+          "price_expectancy_bps": -30.227367276291005,
+          "net_r_expectancy": -1.0,
+          "lower95_bps": -32.104542771873874,
+          "days": 2
+        },
+        "failed|range_highvol": {
+          "n": 7,
+          "price_pf": 0.9837424389940295,
+          "price_expectancy_bps": -0.21009997060380453,
+          "net_r_expectancy": -0.09566654425267083,
+          "lower95_bps": -17.183808432522024,
+          "days": 7
+        },
+        "failed|range_normal": {
+          "n": 116,
+          "price_pf": 0.7507762584752947,
+          "price_expectancy_bps": -3.810273133470793,
+          "net_r_expectancy": -0.19046024256703253,
+          "lower95_bps": -9.46942448464546,
+          "days": 81
+        },
+        "rotation|trend_highvol": {
+          "n": 0,
+          "price_pf": null,
+          "price_expectancy_bps": null,
+          "net_r_expectancy": null,
+          "lower95_bps": null,
+          "days": 0
+        },
+        "rotation|trend_normal": {
+          "n": 0,
+          "price_pf": null,
+          "price_expectancy_bps": null,
+          "net_r_expectancy": null,
+          "lower95_bps": null,
+          "days": 0
+        },
+        "rotation|range_highvol": {
+          "n": 2,
+          "price_pf": 0.0,
+          "price_expectancy_bps": -7.56672430859401,
+          "net_r_expectancy": -1.0,
+          "lower95_bps": -8.289265613574917,
+          "days": 2
+        },
+        "rotation|range_normal": {
+          "n": 33,
+          "price_pf": 0.6837827837547374,
+          "price_expectancy_bps": -3.038006680630878,
+          "net_r_expectancy": -0.35946971129828376,
+          "lower95_bps": -9.902864945718457,
+          "days": 31
+        }
+      },
+      "baseline": {
+        "n": 41,
+        "price_pf": 1.331085697166167,
+        "price_expectancy_bps": 3.264538469666871,
+        "net_r_expectancy": 0.17557153422014687,
+        "lower95_bps": -3.9800206712907413,
+        "days": 18
+      },
+      "selected": {
+        "n": 0,
+        "price_pf": null,
+        "price_expectancy_bps": null,
+        "net_r_expectancy": null,
+        "lower95_bps": null,
+        "days": 0
+      }
+    },
+    {
+      "start": "2026-09-01T18:30:00+00:00",
+      "end": "2026-10-01T18:30:00+00:00",
+      "scores": {
+        "accept": {
+          "n": 67,
+          "price_pf": 1.6476652481848495,
+          "price_expectancy_bps": 7.22957753418438,
+          "net_r_expectancy": 0.5291620004628368,
+          "lower95_bps": -0.27626267919490066,
+          "days": 60
+        },
+        "failed": {
+          "n": 119,
+          "price_pf": 0.7510999446126647,
+          "price_expectancy_bps": -3.494804225138833,
+          "net_r_expectancy": -0.17405453917531932,
+          "lower95_bps": -8.873959521954013,
+          "days": 84
+        },
+        "rotation": {
+          "n": 39,
+          "price_pf": 0.5972205746659479,
+          "price_expectancy_bps": -3.7942351497639786,
+          "net_r_expectancy": -0.426881223346943,
+          "lower95_bps": -9.216559859137064,
+          "days": 37
+        }
+      },
+      "regime_scores": {
+        "accept|trend_highvol": {
+          "n": 0,
+          "price_pf": null,
+          "price_expectancy_bps": null,
+          "net_r_expectancy": null,
+          "lower95_bps": null,
+          "days": 0
+        },
+        "accept|trend_normal": {
+          "n": 2,
+          "price_pf": 1.649748841205906,
+          "price_expectancy_bps": 6.666883595239197,
+          "net_r_expectancy": 0.5949640287771591,
+          "lower95_bps": -20.521417422971457,
+          "days": 2
+        },
+        "accept|range_highvol": {
+          "n": 0,
+          "price_pf": null,
+          "price_expectancy_bps": null,
+          "net_r_expectancy": null,
+          "lower95_bps": null,
+          "days": 0
+        },
+        "accept|range_normal": {
+          "n": 65,
+          "price_pf": 1.6476064632115222,
+          "price_expectancy_bps": 7.246891193844232,
+          "net_r_expectancy": 0.52713732266855,
+          "lower95_bps": -0.9306629211333758,
+          "days": 58
+        },
+        "failed|trend_highvol": {
+          "n": 1,
+          "price_pf": 0.0,
+          "price_expectancy_bps": -33.3177609785093,
+          "net_r_expectancy": -1.0,
+          "lower95_bps": -33.3177609785093,
+          "days": 1
+        },
+        "failed|trend_normal": {
+          "n": 2,
+          "price_pf": 0.0,
+          "price_expectancy_bps": -30.227367276291005,
+          "net_r_expectancy": -1.0,
+          "lower95_bps": -32.104542771873874,
+          "days": 2
+        },
+        "failed|range_highvol": {
+          "n": 5,
+          "price_pf": 1.5408470148752504,
+          "price_expectancy_bps": 6.247337350236854,
+          "net_r_expectancy": 0.26606683804626086,
+          "lower95_bps": -17.35094433159003,
+          "days": 5
+        },
+        "failed|range_normal": {
+          "n": 111,
+          "price_pf": 0.7674362493035994,
+          "price_expectancy_bps": -3.183296342446974,
+          "net_r_expectancy": -0.1715569761449937,
+          "lower95_bps": -8.773661319901738,
+          "days": 78
+        },
+        "rotation|trend_highvol": {
+          "n": 0,
+          "price_pf": null,
+          "price_expectancy_bps": null,
+          "net_r_expectancy": null,
+          "lower95_bps": null,
+          "days": 0
+        },
+        "rotation|trend_normal": {
+          "n": 0,
+          "price_pf": null,
+          "price_expectancy_bps": null,
+          "net_r_expectancy": null,
+          "lower95_bps": null,
+          "days": 0
+        },
+        "rotation|range_highvol": {
+          "n": 2,
+          "price_pf": 0.0,
+          "price_expectancy_bps": -7.56672430859401,
+          "net_r_expectancy": -1.0,
+          "lower95_bps": -8.289265613574917,
+          "days": 2
+        },
+        "rotation|range_normal": {
+          "n": 37,
+          "price_pf": 0.6228783852653106,
+          "price_expectancy_bps": -3.5903168168542474,
+          "net_r_expectancy": -0.3959018300143453,
+          "lower95_bps": -9.173746807832568,
+          "days": 35
+        }
+      },
+      "baseline": {
+        "n": 42,
+        "price_pf": 2.2964140857541206,
+        "price_expectancy_bps": 9.338340985962363,
+        "net_r_expectancy": 0.4553576120520537,
+        "lower95_bps": 1.2096577339043697,
+        "days": 19
+      },
+      "selected": {
+        "n": 0,
+        "price_pf": null,
+        "price_expectancy_bps": null,
+        "net_r_expectancy": null,
+        "lower95_bps": null,
+        "days": 0
+      }
+    },
+    {
+      "start": "2026-10-01T18:30:00+00:00",
+      "end": "2026-10-31T18:30:00+00:00",
+      "scores": {
+        "accept": {
+          "n": 66,
+          "price_pf": 1.6647473035510059,
+          "price_expectancy_bps": 6.626225929176644,
+          "net_r_expectancy": 0.45688692668886083,
+          "lower95_bps": -0.07636861291220358,
+          "days": 60
+        },
+        "failed": {
+          "n": 128,
+          "price_pf": 0.9134249858142031,
+          "price_expectancy_bps": -1.03952904189165,
+          "net_r_expectancy": -0.04682388859945274,
+          "lower95_bps": -6.45550197878949,
+          "days": 88
+        },
+        "rotation": {
+          "n": 42,
+          "price_pf": 1.0020432490663744,
+          "price_expectancy_bps": 0.01657838944842486,
+          "net_r_expectancy": -0.158016093617786,
+          "lower95_bps": -5.977796138683159,
+          "days": 41
+        }
+      },
+      "regime_scores": {
+        "accept|trend_highvol": {
+          "n": 0,
+          "price_pf": null,
+          "price_expectancy_bps": null,
+          "net_r_expectancy": null,
+          "lower95_bps": null,
+          "days": 0
+        },
+        "accept|trend_normal": {
+          "n": 2,
+          "price_pf": 1.649748841205906,
+          "price_expectancy_bps": 6.666883595239197,
+          "net_r_expectancy": 0.5949640287771591,
+          "lower95_bps": -20.521417422971457,
+          "days": 2
+        },
+        "accept|range_highvol": {
+          "n": 0,
+          "price_pf": null,
+          "price_expectancy_bps": null,
+          "net_r_expectancy": null,
+          "lower95_bps": null,
+          "days": 0
+        },
+        "accept|range_normal": {
+          "n": 64,
+          "price_pf": 1.6652302101317566,
+          "price_expectancy_bps": 6.624955377112189,
+          "net_r_expectancy": 0.4525720172486015,
+          "lower95_bps": -0.20560985830685735,
+          "days": 58
+        },
+        "failed|trend_highvol": {
+          "n": 0,
+          "price_pf": null,
+          "price_expectancy_bps": null,
+          "net_r_expectancy": null,
+          "lower95_bps": null,
+          "days": 0
+        },
+        "failed|trend_normal": {
+          "n": 0,
+          "price_pf": null,
+          "price_expectancy_bps": null,
+          "net_r_expectancy": null,
+          "lower95_bps": null,
+          "days": 0
+        },
+        "failed|range_highvol": {
+          "n": 4,
+          "price_pf": 3.864727423217556,
+          "price_expectancy_bps": 22.42839895616411,
+          "net_r_expectancy": 1.0180504017867702,
+          "lower95_bps": -15.6583127416523,
+          "days": 4
+        },
+        "failed|range_normal": {
+          "n": 124,
+          "price_pf": 0.8520381462100705,
+          "price_expectancy_bps": -1.7965589773128037,
+          "net_r_expectancy": -0.08117467216029864,
+          "lower95_bps": -6.747547544507951,
+          "days": 85
+        },
+        "rotation|trend_highvol": {
+          "n": 0,
+          "price_pf": null,
+          "price_expectancy_bps": null,
+          "net_r_expectancy": null,
+          "lower95_bps": null,
+          "days": 0
+        },
+        "rotation|trend_normal": {
+          "n": 0,
+          "price_pf": null,
+          "price_expectancy_bps": null,
+          "net_r_expectancy": null,
+          "lower95_bps": null,
+          "days": 0
+        },
+        "rotation|range_highvol": {
+          "n": 2,
+          "price_pf": 0.0,
+          "price_expectancy_bps": -7.56672430859401,
+          "net_r_expectancy": -1.0,
+          "lower95_bps": -8.289265613574917,
+          "days": 2
+        },
+        "rotation|range_normal": {
+          "n": 40,
+          "price_pf": 1.0486106334597516,
+          "price_expectancy_bps": 0.3957435243505466,
+          "net_r_expectancy": -0.11591689829867531,
+          "lower95_bps": -6.245640287271849,
+          "days": 39
+        }
+      },
+      "baseline": {
+        "n": 43,
+        "price_pf": 0.7476657157281738,
+        "price_expectancy_bps": -3.0372497295426046,
+        "net_r_expectancy": -0.1523957896175302,
+        "lower95_bps": -9.910199383619537,
+        "days": 20
+      },
+      "selected": {
+        "n": 0,
+        "price_pf": null,
+        "price_expectancy_bps": null,
+        "net_r_expectancy": null,
+        "lower95_bps": null,
+        "days": 0
+      }
+    },
+    {
+      "start": "2026-10-31T18:30:00+00:00",
+      "end": "2026-11-30T18:30:00+00:00",
+      "scores": {
+        "accept": {
+          "n": 65,
+          "price_pf": 1.3567744582150454,
+          "price_expectancy_bps": 3.459610863386758,
+          "net_r_expectancy": 0.368093806323967,
+          "lower95_bps": -2.7263937615690033,
+          "days": 62
+        },
+        "failed": {
+          "n": 133,
+          "price_pf": 0.9284518902751756,
+          "price_expectancy_bps": -0.8842945690255154,
+          "net_r_expectancy": -0.06299365377999216,
+          "lower95_bps": -5.3200049758717025,
+          "days": 93
+        },
+        "rotation": {
+          "n": 44,
+          "price_pf": 1.1392996711550554,
+          "price_expectancy_bps": 1.1081060379939942,
+          "net_r_expectancy": -0.0876821252628379,
+          "lower95_bps": -4.9409687506065305,
+          "days": 43
+        }
+      },
+      "regime_scores": {
+        "accept|trend_highvol": {
+          "n": 0,
+          "price_pf": null,
+          "price_expectancy_bps": null,
+          "net_r_expectancy": null,
+          "lower95_bps": null,
+          "days": 0
+        },
+        "accept|trend_normal": {
+          "n": 2,
+          "price_pf": 1.649748841205906,
+          "price_expectancy_bps": 6.666883595239197,
+          "net_r_expectancy": 0.5949640287771591,
+          "lower95_bps": -20.521417422971457,
+          "days": 2
+        },
+        "accept|range_highvol": {
+          "n": 0,
+          "price_pf": null,
+          "price_expectancy_bps": null,
+          "net_r_expectancy": null,
+          "lower95_bps": null,
+          "days": 0
+        },
+        "accept|range_normal": {
+          "n": 63,
+          "price_pf": 1.34691472179461,
+          "price_expectancy_bps": 3.357792681423189,
+          "net_r_expectancy": 0.3608915770397387,
+          "lower95_bps": -2.7592863399011613,
+          "days": 60
+        },
+        "failed|trend_highvol": {
+          "n": 0,
+          "price_pf": null,
+          "price_expectancy_bps": null,
+          "net_r_expectancy": null,
+          "lower95_bps": null,
+          "days": 0
+        },
+        "failed|trend_normal": {
+          "n": 0,
+          "price_pf": null,
+          "price_expectancy_bps": null,
+          "net_r_expectancy": null,
+          "lower95_bps": null,
+          "days": 0
+        },
+        "failed|range_highvol": {
+          "n": 3,
+          "price_pf": 0.901630367681931,
+          "price_expectancy_bps": -1.1651510113539214,
+          "net_r_expectancy": -0.419377527694741,
+          "lower95_bps": -23.479215222028984,
+          "days": 3
+        },
+        "failed|range_normal": {
+          "n": 130,
+          "price_pf": 0.9290444968191305,
+          "price_expectancy_bps": -0.8778132665102445,
+          "net_r_expectancy": -0.054769410535805654,
+          "lower95_bps": -6.274127001969053,
+          "days": 92
+        },
+        "rotation|trend_highvol": {
+          "n": 0,
+          "price_pf": null,
+          "price_expectancy_bps": null,
+          "net_r_expectancy": null,
+          "lower95_bps": null,
+          "days": 0
+        },
+        "rotation|trend_normal": {
+          "n": 0,
+          "price_pf": null,
+          "price_expectancy_bps": null,
+          "net_r_expectancy": null,
+          "lower95_bps": null,
+          "days": 0
+        },
+        "rotation|range_highvol": {
+          "n": 1,
+          "price_pf": 0.0,
+          "price_expectancy_bps": -6.844183003613103,
+          "net_r_expectancy": -1.0,
+          "lower95_bps": -6.844183003613103,
+          "days": 1
+        },
+        "rotation|range_normal": {
+          "n": 43,
+          "price_pf": 1.1620219581858304,
+          "price_expectancy_bps": 1.2930429924499731,
+          "net_r_expectancy": -0.06646543050150855,
+          "lower95_bps": -5.5539230304660325,
+          "days": 42
+        }
+      },
+      "baseline": {
+        "n": 27,
+        "price_pf": 2.299295863091157,
+        "price_expectancy_bps": 11.14691592045222,
+        "net_r_expectancy": 0.7553447284742499,
+        "lower95_bps": -3.339950171355584,
+        "days": 16
+      },
+      "selected": {
+        "n": 0,
+        "price_pf": null,
+        "price_expectancy_bps": null,
+        "net_r_expectancy": null,
+        "lower95_bps": null,
+        "days": 0
+      }
+    }
+  ],
+  "baseline": {
+    "n": 192,
+    "price_pf": 1.4191134291748304,
+    "price_expectancy_bps": 4.018937080462723,
+    "net_r_expectancy": 0.23435806649564989,
+    "lower95_bps": 0.18891436339005435,
+    "days": 91
+  },
+  "selected": {
+    "n": 0,
+    "price_pf": null,
+    "price_expectancy_bps": null,
+    "net_r_expectancy": null,
+    "lower95_bps": null,
+    "days": 0
+  },
+  "latest": {
+    "accept": {
+      "n": 50,
+      "price_pf": 1.3942465686206205,
+      "price_expectancy_bps": 3.6802613928505674,
+      "net_r_expectancy": 0.3859828422565874,
+      "lower95_bps": -3.169156460028091,
+      "days": 47
+    },
+    "failed": {
+      "n": 50,
+      "price_pf": 1.3166649459471798,
+      "price_expectancy_bps": 3.8828627990269333,
+      "net_r_expectancy": 0.08354137976441854,
+      "lower95_bps": -4.900519650534249,
+      "days": 37
+    },
+    "rotation": {
+      "n": 50,
+      "price_pf": 1.3664534673733155,
+      "price_expectancy_bps": 2.800423418633872,
+      "net_r_expectancy": 0.1936002518145164,
+      "lower95_bps": -3.9700049565133755,
+      "days": 48
+    }
+  },
+  "limitations": [
+    "Existing archive trades are counterfactual, not live fills.",
+    "Price PF uses signed entry-to-exit basis points before explicit commission, net R uses recorded costs.",
+    "Day-cluster bootstrap is exploratory; serial dependence across days remains.",
+    "Previously inspected holdout is retrospective, not untouched.",
+    "Fold scores use fixed 180-day history; selected subset does not resimulate portfolio sizing or daily limits."
+  ]
+}

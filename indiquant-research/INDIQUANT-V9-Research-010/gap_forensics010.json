@@ -1,0 +1,53 @@
+{
+  "prior_trade": {
+    "variant": "B",
+    "split": "holdout",
+    "stress": "False",
+    "model": "rotation",
+    "entry_time": "2026-11-18 22:30:00+00:00",
+    "exit_time": "2026-11-19 01:00:00+00:00",
+    "signal_time": "2026-11-18 22:15:00+00:00",
+    "regime": "transition",
+    "direction": "1",
+    "efficiency": "0.24200745766856366",
+    "vol_ratio": "0.9223507917174161",
+    "entry": "3725.41",
+    "stop": "3722.98",
+    "target": "3770.0",
+    "exit": "3714.49",
+    "lots": "0.09",
+    "pnl": "-99.27000000000065",
+    "planned_risk": "22.859999999998525",
+    "R": "-4.342519685039679",
+    "equity": "5907.750000000023",
+    "drawdown": "121.36999999999989",
+    "reason": "gap_exit"
+  },
+  "clock_hypotheses": [
+    {
+      "clock_hypothesis": "archive_labels_as_raw_broker_clock",
+      "available": true,
+      "ticks": 12695,
+      "first_raw_time": "2026-11-18T22:30:00.117000+00:00",
+      "first_bid": 3725.18,
+      "first_ask": 3725.41,
+      "first_stop_cross_raw": "2026-11-19T01:00:02.792000+00:00",
+      "first_stop_cross_bid": 3714.49,
+      "largest_gap_sec": 7202.917,
+      "largest_gap_start_raw": "2026-11-18T22:59:59.875000+00:00"
+    },
+    {
+      "clock_hypothesis": "archive_labels_as_UTC",
+      "available": true,
+      "ticks": 31134,
+      "first_raw_time": "2026-11-19T01:00:02.792000+00:00",
+      "first_bid": 3714.49,
+      "first_ask": 3754.3,
+      "first_stop_cross_raw": "2026-11-19T01:00:02.792000+00:00",
+      "first_stop_cross_bid": 3714.49,
+      "largest_gap_sec": 12.777,
+      "largest_gap_start_raw": "2026-11-19T01:00:02.792000+00:00"
+    }
+  ],
+  "note": "Forensic comparison only. Archived data timestamp timezone not independently certified; no reconstruction claim if times or quotes mismatch."
+}

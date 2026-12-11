@@ -1,0 +1,764 @@
+{
+  "study": "010",
+  "mode": "read-only demo historical tick simulation",
+  "capital": 5000.0,
+  "acquisition": {
+    "start": 1796083200,
+    "end": 1796920200,
+    "offset": 7200,
+    "specs": {
+      "XAUUSD": {
+        "point": 0.01,
+        "tick": 0.01,
+        "contract": 100.0,
+        "min_lot": 0.01,
+        "lot_step": 0.01,
+        "profit_currency": "USD"
+      },
+      "EURUSD": {
+        "point": 1e-05,
+        "tick": 1e-05,
+        "contract": 100000.0,
+        "min_lot": 0.01,
+        "lot_step": 0.01,
+        "profit_currency": "USD"
+      },
+      "GBPUSD": {
+        "point": 1e-05,
+        "tick": 1e-05,
+        "contract": 100000.0,
+        "min_lot": 0.01,
+        "lot_step": 0.01,
+        "profit_currency": "USD"
+      },
+      "USDJPY": {
+        "point": 0.001,
+        "tick": 0.001,
+        "contract": 100000.0,
+        "min_lot": 0.01,
+        "lot_step": 0.01,
+        "profit_currency": "JPY"
+      }
+    },
+    "source": "MT5 demo COPY_TICKS_INFO",
+    "offset_limit": "Current +120min mapping verified across symbols; December window only, historic broker timezone inferred, not independently certified."
+  },
+  "coverage": {
+    "XAUUSD": {
+      "ticks": 2095143,
+      "raw_count": 2095143,
+      "invalid_or_boundary": 0,
+      "empty_files": 1,
+      "first": "2026-12-01T00:00:00.049000+00:00",
+      "last": "2026-12-10T16:29:59.900000+00:00",
+      "max_quote_gap_seconds": 180000.609,
+      "gaps_over_60s": 7,
+      "spread_p50": 0.15000000000009095,
+      "spread_p95": 0.2300000000000182,
+      "spread_p99": 0.23999999999978172,
+      "files": [
+        {
+          "file": "XAUUSD_1796083200_1796169600.npz",
+          "ticks": 390145,
+          "sha256": "a3e408a2e29c3d96a2257c828cc81f4da06bca7e1a90b39ea23621e4d8e952b8"
+        },
+        {
+          "file": "XAUUSD_1796169600_1796256000.npz",
+          "ticks": 316898,
+          "sha256": "372a20abc9a0325b00f6b1e7ef3b6772712e668adba9a369f33dd01880928696"
+        },
+        {
+          "file": "XAUUSD_1796256000_1796342400.npz",
+          "ticks": 292123,
+          "sha256": "d9cfa26832708f0c9167ae36f5a667fde55a68674267e2a455b5d52280dabc8a"
+        },
+        {
+          "file": "XAUUSD_1796342400_1796428800.npz",
+          "ticks": 259062,
+          "sha256": "a41f815a412970a030f9817aefaaf32767dc0a84e94394d2a4c3c5e851f58064"
+        },
+        {
+          "file": "XAUUSD_1796428800_1796515200.npz",
+          "ticks": 0,
+          "sha256": "5958bfa111664374d690047214284ed367b113d5c3f0c3181898df496b349de5"
+        },
+        {
+          "file": "XAUUSD_1796515200_1796601600.npz",
+          "ticks": 11187,
+          "sha256": "5852c8f96216c1013dd15b023f614f2f087c5bd7f4929978872b55cd8b8e7ee2"
+        },
+        {
+          "file": "XAUUSD_1796601600_1796688000.npz",
+          "ticks": 222731,
+          "sha256": "97c9bb6e8a37684b5d6c1f6dbebbf4b87bf4d1dc89464f98079253c8cbca9e55"
+        },
+        {
+          "file": "XAUUSD_1796688000_1796774400.npz",
+          "ticks": 187108,
+          "sha256": "6c411e3d0984b4ea1edd664e74481d27d5f0d67d17820d32311734c6a77097bf"
+        },
+        {
+          "file": "XAUUSD_1796774400_1796860800.npz",
+          "ticks": 223119,
+          "sha256": "a670fb798a5f5a0a6f6658978a79ccdd807810ae77335522630fc1da1eb9936e"
+        },
+        {
+          "file": "XAUUSD_1796860800_1796920200.npz",
+          "ticks": 192770,
+          "sha256": "a0c91d55f27b79e2a8e22f5a952e22ea4884dbff1d1a82b9394c56660924be04"
+        }
+      ],
+      "bars": 682,
+      "signals": 52
+    },
+    "EURUSD": {
+      "ticks": 1737759,
+      "raw_count": 1737759,
+      "invalid_or_boundary": 0,
+      "empty_files": 1,
+      "first": "2026-12-01T00:00:00.090000+00:00",
+      "last": "2026-12-10T16:29:59.991000+00:00",
+      "max_quote_gap_seconds": 172848.74,
+      "gaps_over_60s": 11,
+      "spread_p50": 2.999999999997449e-05,
+      "spread_p95": 4.0000000000040004e-05,
+      "spread_p99": 4.0000000000040004e-05,
+      "files": [
+        {
+          "file": "EURUSD_1796083200_1796169600.npz",
+          "ticks": 217054,
+          "sha256": "8f8e500f86b2a5a74596c794c2feb3be9cbb6ce397ad7ad06721209a38a18f46"
+        },
+        {
+          "file": "EURUSD_1796169600_1796256000.npz",
+          "ticks": 185720,
+          "sha256": "4a18fe033455bff3bad9e1f43dfafdc01a4253283be1f5293d46dd0ee92ecbad"
+        },
+        {
+          "file": "EURUSD_1796256000_1796342400.npz",
+          "ticks": 221956,
+          "sha256": "8f007460561e93c85f00e8f7a989f299e7f71f96a3e036be49a61838fc759a4a"
+        },
+        {
+          "file": "EURUSD_1796342400_1796428800.npz",
+          "ticks": 246547,
+          "sha256": "40f5b022e09efd45f6a0e11bff298fb602c73c29885ebff41639fdde8305d13d"
+        },
+        {
+          "file": "EURUSD_1796428800_1796515200.npz",
+          "ticks": 0,
+          "sha256": "5958bfa111664374d690047214284ed367b113d5c3f0c3181898df496b349de5"
+        },
+        {
+          "file": "EURUSD_1796515200_1796601600.npz",
+          "ticks": 6589,
+          "sha256": "f7a1ca18fc496469cf5637edb6905b656caf5738c287c9e32a189e7d70911271"
+        },
+        {
+          "file": "EURUSD_1796601600_1796688000.npz",
+          "ticks": 190083,
+          "sha256": "1166dc54d4f62ab37e3a04cc4c80ee8d181a04f0a1894a45bf17b5e4edbe34c9"
+        },
+        {
+          "file": "EURUSD_1796688000_1796774400.npz",
+          "ticks": 174655,
+          "sha256": "1bc278d9ce6792448a88942ab47849a2db79256f8031df8ea36448fa4249e2bd"
+        },
+        {
+          "file": "EURUSD_1796774400_1796860800.npz",
+          "ticks": 264490,
+          "sha256": "55a7634103ccfd42684010ea9e68aacdee8b52f8c5e42790da338fceda594dca"
+        },
+        {
+          "file": "EURUSD_1796860800_1796920200.npz",
+          "ticks": 230665,
+          "sha256": "843fddc6abc2d63ed7769f5af3fe0b28febcec99ded2ea475ef7deb5b9bb7b8e"
+        }
+      ],
+      "bars": 738,
+      "signals": 101
+    },
+    "GBPUSD": {
+      "ticks": 1838063,
+      "raw_count": 1838063,
+      "invalid_or_boundary": 0,
+      "empty_files": 1,
+      "first": "2026-12-01T00:00:00.028000+00:00",
+      "last": "2026-12-10T16:29:59.919000+00:00",
+      "max_quote_gap_seconds": 172869.368,
+      "gaps_over_60s": 12,
+      "spread_p50": 4.0000000000040004e-05,
+      "spread_p95": 4.0000000000040004e-05,
+      "spread_p99": 5.0000000000105516e-05,
+      "files": [
+        {
+          "file": "GBPUSD_1796083200_1796169600.npz",
+          "ticks": 203147,
+          "sha256": "1f94f22b188a0e39c3928a65c1dab092cb763778b943d9ba6e4d0bf6ca3a6e3a"
+        },
+        {
+          "file": "GBPUSD_1796169600_1796256000.npz",
+          "ticks": 163885,
+          "sha256": "b2b4004446977a63ab37e59de119ef936c237dfbc12b342c868d503dcaea04ec"
+        },
+        {
+          "file": "GBPUSD_1796256000_1796342400.npz",
+          "ticks": 238739,
+          "sha256": "eb50ff399245f916ef03dbd4528fb2833b266bc5f1f585296e745271f7b4ba9c"
+        },
+        {
+          "file": "GBPUSD_1796342400_1796428800.npz",
+          "ticks": 235078,
+          "sha256": "ae3d7378ee37526098d145862b77d4dc138be285fc6a175a48138c52c51ba655"
+        },
+        {
+          "file": "GBPUSD_1796428800_1796515200.npz",
+          "ticks": 0,
+          "sha256": "5958bfa111664374d690047214284ed367b113d5c3f0c3181898df496b349de5"
+        },
+        {
+          "file": "GBPUSD_1796515200_1796601600.npz",
+          "ticks": 6133,
+          "sha256": "2186ec224ea5a2181e7a156d7a47066b02acd5c30cf44bb4686e03bd82cb5aba"
+        },
+        {
+          "file": "GBPUSD_1796601600_1796688000.npz",
+          "ticks": 191832,
+          "sha256": "d775319b12fb8d81c306e3e74506d5f237eda088d4caf64029f6711737bec711"
+        },
+        {
+          "file": "GBPUSD_1796688000_1796774400.npz",
+          "ticks": 191104,
+          "sha256": "f016ff4bfe311d32de9bbe38791c26c5b4669703d81479cda84cc5c11ff00b5d"
+        },
+        {
+          "file": "GBPUSD_1796774400_1796860800.npz",
+          "ticks": 315818,
+          "sha256": "689b23cbb843af6a21f3d23f3f91d580783ec687e18188fe3831a70750278689"
+        },
+        {
+          "file": "GBPUSD_1796860800_1796920200.npz",
+          "ticks": 292327,
+          "sha256": "b7e03fd91d1570be7d73dfd58b2691874f84290976aba131f578035d4a28a49d"
+        }
+      ],
+      "bars": 738,
+      "signals": 92
+    },
+    "USDJPY": {
+      "ticks": 1987778,
+      "raw_count": 1987778,
+      "invalid_or_boundary": 0,
+      "empty_files": 1,
+      "first": "2026-12-01T00:00:00.057000+00:00",
+      "last": "2026-12-10T16:29:59.987000+00:00",
+      "max_quote_gap_seconds": 172936.771,
+      "gaps_over_60s": 13,
+      "spread_p50": 0.0049999999999954525,
+      "spread_p95": 0.007000000000005002,
+      "spread_p99": 0.049000000000006594,
+      "files": [
+        {
+          "file": "USDJPY_1796083200_1796169600.npz",
+          "ticks": 212558,
+          "sha256": "baa50a704a1518b8ed5f0f7764f0911bd0808933fe25037c59fea3cc032b8414"
+        },
+        {
+          "file": "USDJPY_1796169600_1796256000.npz",
+          "ticks": 241640,
+          "sha256": "d9eabf64d2465df039df54ae7403f1b22f452c783d7d788e465c154a77524f2a"
+        },
+        {
+          "file": "USDJPY_1796256000_1796342400.npz",
+          "ticks": 266245,
+          "sha256": "489b78e80e92cc9c2e90a5247b661d0853d713e52e2a26ada24d8233af042073"
+        },
+        {
+          "file": "USDJPY_1796342400_1796428800.npz",
+          "ticks": 266305,
+          "sha256": "9aa739b845bdc9eb4f67fcc0032ddf0dd485ab94c69589c29f7c52ba693ef503"
+        },
+        {
+          "file": "USDJPY_1796428800_1796515200.npz",
+          "ticks": 0,
+          "sha256": "5958bfa111664374d690047214284ed367b113d5c3f0c3181898df496b349de5"
+        },
+        {
+          "file": "USDJPY_1796515200_1796601600.npz",
+          "ticks": 8794,
+          "sha256": "fb423904905cfb8d45e27f8fd67d187253a69b29e0d9a1a65ff3ba1676f51c2d"
+        },
+        {
+          "file": "USDJPY_1796601600_1796688000.npz",
+          "ticks": 297589,
+          "sha256": "ce4c92aea79879b8c25749ed3b0e52818e67d50b157442039d8d1ef148f35c9c"
+        },
+        {
+          "file": "USDJPY_1796688000_1796774400.npz",
+          "ticks": 201185,
+          "sha256": "b8a79d8a57f21e35288747c2cdd015115b19b7a385220b4e404084c23702d7ac"
+        },
+        {
+          "file": "USDJPY_1796774400_1796860800.npz",
+          "ticks": 259670,
+          "sha256": "3a21d009867088cb81d54fbe272d190fc57ff4cdefdb2f0ee2c2cffa3f7fabb6"
+        },
+        {
+          "file": "USDJPY_1796860800_1796920200.npz",
+          "ticks": 233792,
+          "sha256": "b250522b600966d2b6fbac820792d0dcf94f63dfd9832fb77a71fae28437e4ae"
+        }
+      ],
+      "bars": 738,
+      "signals": 98
+    }
+  },
+  "variants": {
+    "A": [
+      "accept",
+      "failed",
+      "rotation"
+    ],
+    "B": [
+      "accept",
+      "rotation"
+    ]
+  },
+  "scenarios": {
+    "base": [
+      1,
+      0
+    ],
+    "stress_2x": [
+      2,
+      1
+    ],
+    "stress_5x": [
+      5,
+      3
+    ]
+  },
+  "rules": {
+    "risk_cap": 25.0,
+    "daily_loss_budget": 45.0,
+    "one_position_across_symbols": true,
+    "commission_usd_per_lot_round_trip": 8.0,
+    "max_entries_per_utc_day": 5,
+    "max_hold_hours": 3,
+    "quote_gap_seconds": 60,
+    "signals": "Original auction logic on causal prior 96 quote-constructed bid bars; tick count volume proxy."
+  },
+  "limitations": [
+    "Historical data not independent prospective evidence; sample is short.",
+    "Quote-side fills are simulated, not actual broker execution. Target fills assume crossing and no queue delay.",
+    "Historical timezone mapping inferred from verified current offset; no DST crossing in sampled December.",
+    "Fee is a research assumption, not verified commission schedule; JPY conversion uses USDJPY exit-side proxy.",
+    "Gap exit occurs on next available quote; realized loss can exceed budget.",
+    "One shared position is a conservative experimental portfolio, not equivalence to V8 runtime.",
+    "No order API calls; no live orders."
+  ],
+  "results": {
+    "A/base": {
+      "trades": 25,
+      "days": 7,
+      "net_closed": 24.389887856376898,
+      "equity_marked": 5024.389887856376,
+      "pf": 1.0655851301477988,
+      "mean_R": 0.1292615047393045,
+      "max_marked_dd": 121.27938898822322,
+      "max_closed_dd": 120.0517297317574,
+      "worst_R": -1.0408163265304429,
+      "ES_5pct_R": -1.0331958870503777,
+      "loss_beyond_1R": 6,
+      "gap_exits": 4,
+      "worst_MAE_R": -1.0408163265304429,
+      "best_MFE_R": 3.733333333333385,
+      "open": null,
+      "skipped": {
+        "reward_margin": 129,
+        "spread_stop": 8,
+        "portfolio_overlap": 85,
+        "minimum_lot": 15,
+        "daily_budget": 81
+      },
+      "by_symbol": {
+        "EURUSD": 10,
+        "USDJPY": 5,
+        "XAUUSD": 6,
+        "GBPUSD": 4
+      }
+    },
+    "A/stress_2x": {
+      "trades": 25,
+      "days": 7,
+      "net_closed": 63.78186128734759,
+      "equity_marked": 5063.78186128735,
+      "pf": 1.2146695486945498,
+      "mean_R": 0.2719531394659729,
+      "max_marked_dd": 100.5270745981461,
+      "max_closed_dd": 68.42500000002929,
+      "worst_R": -1.0470588235294378,
+      "ES_5pct_R": -1.0453771021517568,
+      "loss_beyond_1R": 7,
+      "gap_exits": 7,
+      "worst_MAE_R": -1.0470588235294378,
+      "best_MFE_R": 3.6878777106292078,
+      "open": null,
+      "skipped": {
+        "reward_margin": 161,
+        "spread_stop": 27,
+        "portfolio_overlap": 89,
+        "minimum_lot": 16,
+        "daily_budget": 25
+      },
+      "by_symbol": {
+        "EURUSD": 9,
+        "USDJPY": 5,
+        "XAUUSD": 8,
+        "GBPUSD": 3
+      }
+    },
+    "A/stress_5x": {
+      "trades": 13,
+      "days": 6,
+      "net_closed": -42.15707520891678,
+      "equity_marked": 4957.842924791083,
+      "pf": 0.7050921636312336,
+      "mean_R": 0.02357369304728593,
+      "max_marked_dd": 79.65999999999985,
+      "max_closed_dd": 57.29999999999927,
+      "worst_R": -1.0153677277716144,
+      "ES_5pct_R": -1.0153677277716144,
+      "loss_beyond_1R": 3,
+      "gap_exits": 4,
+      "worst_MAE_R": -1.0153677277716144,
+      "best_MFE_R": 3.5621959694232976,
+      "open": null,
+      "skipped": {
+        "reward_margin": 100,
+        "spread_stop": 141,
+        "minimum_lot": 35,
+        "portfolio_overlap": 54
+      },
+      "by_symbol": {
+        "XAUUSD": 9,
+        "USDJPY": 1,
+        "EURUSD": 3
+      }
+    },
+    "B/base": {
+      "trades": 17,
+      "days": 7,
+      "net_closed": -31.000680991616203,
+      "equity_marked": 4968.999319008385,
+      "pf": 0.8675848575818392,
+      "mean_R": -0.19802968445895403,
+      "max_marked_dd": 135.56495959857784,
+      "max_closed_dd": 101.38495959857937,
+      "worst_R": -1.040816326530443,
+      "ES_5pct_R": -1.040816326530443,
+      "loss_beyond_1R": 6,
+      "gap_exits": 5,
+      "worst_MAE_R": -1.040816326530443,
+      "best_MFE_R": 3.627358490565782,
+      "open": null,
+      "skipped": {
+        "reward_margin": 167,
+        "minimum_lot": 24,
+        "portfolio_overlap": 35,
+        "spread_stop": 5,
+        "daily_budget": 28
+      },
+      "by_symbol": {
+        "USDJPY": 3,
+        "XAUUSD": 7,
+        "GBPUSD": 3,
+        "EURUSD": 4
+      }
+    },
+    "B/stress_2x": {
+      "trades": 14,
+      "days": 6,
+      "net_closed": -112.12500000003764,
+      "equity_marked": 4887.874999999963,
+      "pf": 0.4586340921709272,
+      "mean_R": -0.48625190550097,
+      "max_marked_dd": 175.63000000002194,
+      "max_closed_dd": 137.9400000000187,
+      "worst_R": -1.0436953807740759,
+      "ES_5pct_R": -1.0436953807740759,
+      "loss_beyond_1R": 6,
+      "gap_exits": 6,
+      "worst_MAE_R": -1.0436953807740759,
+      "best_MFE_R": 3.481735159816363,
+      "open": null,
+      "skipped": {
+        "reward_margin": 172,
+        "spread_stop": 23,
+        "minimum_lot": 37,
+        "portfolio_overlap": 30
+      },
+      "by_symbol": {
+        "XAUUSD": 7,
+        "GBPUSD": 3,
+        "EURUSD": 4
+      }
+    },
+    "B/stress_5x": {
+      "trades": 7,
+      "days": 4,
+      "net_closed": -62.179999999986805,
+      "equity_marked": 4937.820000000012,
+      "pf": 0.22099724379860278,
+      "mean_R": -0.6167244255884232,
+      "max_marked_dd": 113.83999999998741,
+      "max_closed_dd": 79.8199999999897,
+      "worst_R": -1.0022522522522672,
+      "ES_5pct_R": -1.0022522522522672,
+      "loss_beyond_1R": 3,
+      "gap_exits": 3,
+      "worst_MAE_R": -1.0022522522522672,
+      "best_MFE_R": 2.0914979757084935,
+      "open": null,
+      "skipped": {
+        "reward_margin": 118,
+        "spread_stop": 118,
+        "minimum_lot": 12,
+        "portfolio_overlap": 21
+      },
+      "by_symbol": {
+        "XAUUSD": 6,
+        "EURUSD": 1
+      }
+    },
+    "XAUUSD/A": {
+      "trades": 15,
+      "days": 7,
+      "net_closed": 361.17000000000564,
+      "equity_marked": 5361.170000000008,
+      "pf": 3.5636712095401424,
+      "mean_R": 1.1978274816368133,
+      "max_marked_dd": 96.52999999999975,
+      "max_closed_dd": 42.48999999999887,
+      "worst_R": -1.0471869328493233,
+      "ES_5pct_R": -1.0471869328493233,
+      "loss_beyond_1R": 8,
+      "gap_exits": 8,
+      "worst_MAE_R": -1.0471869328493233,
+      "best_MFE_R": 15.060820367752552,
+      "open": null,
+      "skipped": {
+        "portfolio_overlap": 7,
+        "reward_margin": 16,
+        "minimum_lot": 14
+      },
+      "by_symbol": {
+        "XAUUSD": 15
+      }
+    },
+    "XAUUSD/B": {
+      "trades": 7,
+      "days": 6,
+      "net_closed": 25.400000000002887,
+      "equity_marked": 5047.280000000005,
+      "pf": 1.3596714811668595,
+      "mean_R": 0.0526453637982738,
+      "max_marked_dd": 94.13999999999487,
+      "max_closed_dd": 57.70999999999731,
+      "worst_R": -1.0255754475703125,
+      "ES_5pct_R": -1.0255754475703125,
+      "loss_beyond_1R": 4,
+      "gap_exits": 4,
+      "worst_MAE_R": -1.0255754475703125,
+      "best_MFE_R": 3.627358490565782,
+      "open": {
+        "portfolio": "B",
+        "scenario": "base",
+        "symbol": "XAUUSD",
+        "model": "accept",
+        "side": -1,
+        "signal_time": "2026-12-10T15:30:00+00:00",
+        "entry_time": "2026-12-10T15:30:00.186000+00:00",
+        "exit_time": "2026-12-10T16:29:59.900000+00:00",
+        "entry_ms": 1796916600186,
+        "exit_ms": 1796920199900,
+        "entry": 3748.92,
+        "stop": 3761.01,
+        "target": 3717.86,
+        "exit": 3737.8999999999996,
+        "lots": 0.02,
+        "planned_risk": 24.34000000000029,
+        "pnl": 21.880000000000873,
+        "R": 0.8989317995070095,
+        "MAE_R": -0.5957271980279365,
+        "MFE_R": 1.4609695973706138,
+        "reason": "open_at_data_end",
+        "closed": false,
+        "marked_equity": 5047.280000000005,
+        "marked_drawdown": 94.13999999999487
+      },
+      "skipped": {
+        "reward_margin": 16,
+        "minimum_lot": 10,
+        "portfolio_overlap": 5
+      },
+      "by_symbol": {
+        "XAUUSD": 7
+      }
+    },
+    "EURUSD/A": {
+      "trades": 11,
+      "days": 6,
+      "net_closed": -43.950000000024694,
+      "equity_marked": 4956.049999999974,
+      "pf": 0.7624067466751948,
+      "mean_R": -0.1916613476482137,
+      "max_marked_dd": 117.48000000000411,
+      "max_closed_dd": 94.57000000000062,
+      "worst_R": -1.0408163265304429,
+      "ES_5pct_R": -1.0408163265304429,
+      "loss_beyond_1R": 2,
+      "gap_exits": 2,
+      "worst_MAE_R": -1.0408163265304429,
+      "best_MFE_R": 3.6451612903203143,
+      "open": null,
+      "skipped": {
+        "spread_stop": 2,
+        "reward_margin": 65,
+        "minimum_lot": 4,
+        "portfolio_overlap": 9,
+        "daily_budget": 10
+      },
+      "by_symbol": {
+        "EURUSD": 11
+      }
+    },
+    "EURUSD/B": {
+      "trades": 5,
+      "days": 3,
+      "net_closed": -115.08999999999666,
+      "equity_marked": 4884.9100000000035,
+      "pf": 0.0,
+      "mean_R": -1.0081632653062023,
+      "max_marked_dd": 116.09000000000742,
+      "max_closed_dd": 115.08999999999651,
+      "worst_R": -1.040816326530443,
+      "ES_5pct_R": -1.040816326530443,
+      "loss_beyond_1R": 1,
+      "gap_exits": 1,
+      "worst_MAE_R": -1.040816326530443,
+      "best_MFE_R": 1.1428571428580108,
+      "open": null,
+      "skipped": {
+        "reward_margin": 59,
+        "portfolio_overlap": 6,
+        "daily_budget": 10
+      },
+      "by_symbol": {
+        "EURUSD": 5
+      }
+    },
+    "GBPUSD/A": {
+      "trades": 9,
+      "days": 5,
+      "net_closed": -111.03000000007656,
+      "equity_marked": 4888.969999999924,
+      "pf": 0.32124954150852403,
+      "mean_R": -0.4831472374605547,
+      "max_marked_dd": 148.97000000002754,
+      "max_closed_dd": 138.73000000002867,
+      "worst_R": -1.0161290322578067,
+      "ES_5pct_R": -1.0161290322578067,
+      "loss_beyond_1R": 2,
+      "gap_exits": 0,
+      "worst_MAE_R": -1.0161290322578067,
+      "best_MFE_R": 2.4895833333325186,
+      "open": null,
+      "skipped": {
+        "reward_margin": 63,
+        "portfolio_overlap": 6,
+        "spread_stop": 3,
+        "minimum_lot": 11
+      },
+      "by_symbol": {
+        "GBPUSD": 9
+      }
+    },
+    "GBPUSD/B": {
+      "trades": 4,
+      "days": 3,
+      "net_closed": -93.53000000001846,
+      "equity_marked": 4906.469999999982,
+      "pf": 0.0,
+      "mean_R": -1.004032258064644,
+      "max_marked_dd": 127.06999999999789,
+      "max_closed_dd": 93.53000000001794,
+      "worst_R": -1.0161290322578067,
+      "ES_5pct_R": -1.0161290322578067,
+      "loss_beyond_1R": 1,
+      "gap_exits": 0,
+      "worst_MAE_R": -1.0161290322578067,
+      "best_MFE_R": 1.3650793650784572,
+      "open": null,
+      "skipped": {
+        "reward_margin": 67,
+        "portfolio_overlap": 1,
+        "spread_stop": 2
+      },
+      "by_symbol": {
+        "GBPUSD": 4
+      }
+    },
+    "USDJPY/A": {
+      "trades": 8,
+      "days": 6,
+      "net_closed": 57.34594417104574,
+      "equity_marked": 5057.345944171046,
+      "pf": 1.6056066630447516,
+      "mean_R": 0.3413348344284966,
+      "max_marked_dd": 57.2874046988527,
+      "max_closed_dd": 45.180248312644835,
+      "worst_R": -1.011010389000848,
+      "ES_5pct_R": -1.011010389000848,
+      "loss_beyond_1R": 1,
+      "gap_exits": 0,
+      "worst_MAE_R": -1.011010389000848,
+      "best_MFE_R": 2.7936580255570886,
+      "open": null,
+      "skipped": {
+        "reward_margin": 66,
+        "portfolio_overlap": 4,
+        "spread_stop": 5,
+        "daily_budget": 15
+      },
+      "by_symbol": {
+        "USDJPY": 8
+      }
+    },
+    "USDJPY/B": {
+      "trades": 5,
+      "days": 3,
+      "net_closed": 98.87283034285551,
+      "equity_marked": 5098.872830342855,
+      "pf": 2.985087079553806,
+      "mean_R": 0.8952645284863713,
+      "max_marked_dd": 53.45014439984607,
+      "max_closed_dd": 25.13046453793504,
+      "worst_R": -1.011010389000848,
+      "ES_5pct_R": -1.011010389000848,
+      "loss_beyond_1R": 1,
+      "gap_exits": 0,
+      "worst_MAE_R": -1.011010389000848,
+      "best_MFE_R": 2.268116927226502,
+      "open": null,
+      "skipped": {
+        "reward_margin": 70,
+        "portfolio_overlap": 3,
+        "spread_stop": 4
+      },
+      "by_symbol": {
+        "USDJPY": 5
+      }
+    }
+  }
+}

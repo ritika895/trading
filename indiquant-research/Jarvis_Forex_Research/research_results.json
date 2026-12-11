@@ -1,0 +1,29 @@
+[
+  {
+    "year": 2023,
+    "train_rows": 188316,
+    "test_rows": 33332,
+    "balanced_accuracy": 0.333533804774157,
+    "trades": 1,
+    "net_usd_proxy": 48.7108655616943,
+    "mean_usd_proxy": 48.7108655616943
+  },
+  {
+    "year": 2024,
+    "train_rows": 221648,
+    "test_rows": 33552,
+    "balanced_accuracy": 0.33942364492894944,
+    "trades": 15,
+    "net_usd_proxy": -156.20637572559917,
+    "mean_usd_proxy": -10.41375838170661
+  },
+  {
+    "year": 2025,
+    "train_rows": 255080,
+    "test_rows": 32970,
+    "balanced_accuracy": 0.3335672745738992,
+    "trades": 0,
+    "net_usd_proxy": 0.0,
+    "mean_usd_proxy": null
+  }
+]

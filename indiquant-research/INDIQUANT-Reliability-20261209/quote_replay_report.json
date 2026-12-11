@@ -1,0 +1,130 @@
+{
+  "ticks": 1497435,
+  "invalid_or_out_of_order": 0,
+  "bars": 440,
+  "start_utc": 1796079600,
+  "end_utc": 1796677200,
+  "models": {
+    "accept": {
+      "n": 2,
+      "price_pf": 76.41089298465725,
+      "mean_bps": 13.011438229167947,
+      "net_r": 0.3924616193917287,
+      "rejected": {
+        "plan_filter": 12
+      },
+      "trades": [
+        {
+          "entry_time": 1796262300,
+          "exit_quote_raw_ms": 1796280299832,
+          "entry": 3652.16,
+          "exit": 3661.79,
+          "side": 1,
+          "reason": "timeout",
+          "price_bps": 26.3679575922197,
+          "net_r": 0.797319932998339
+        },
+        {
+          "entry_time": 1796608800,
+          "exit_quote_raw_ms": 1796626799606,
+          "entry": 3767.23,
+          "exit": 3767.1,
+          "side": 1,
+          "reason": "timeout",
+          "price_bps": -0.34508113388380623,
+          "net_r": -0.01239669421488167
+        }
+      ],
+      "open_position": null
+    },
+    "failed": {
+      "n": 5,
+      "price_pf": 9.075871599416352,
+      "mean_bps": 79.53973485087664,
+      "net_r": 3.430338493015998,
+      "rejected": {
+        "daily_limit": 2
+      },
+      "trades": [
+        {
+          "entry_time": 1796175000,
+          "exit_quote_raw_ms": 1796184663496,
+          "entry": 3587.21,
+          "exit": 3575.84,
+          "side": 1,
+          "reason": "stop",
+          "price_bps": -31.695941971615518,
+          "net_r": -1.0286738351254214
+        },
+        {
+          "entry_time": 1796259600,
+          "exit_quote_raw_ms": 1796267014579,
+          "entry": 3641.16,
+          "exit": 3647.55,
+          "side": -1,
+          "reason": "stop",
+          "price_bps": -17.54935240417979,
+          "net_r": -1.0252365930599856
+        },
+        {
+          "entry_time": 1796346900,
+          "exit_quote_raw_ms": 1796364899237,
+          "entry": 3740.38,
+          "exit": 3689.94,
+          "side": -1,
+          "reason": "timeout",
+          "price_bps": 134.85260855848884,
+          "net_r": 3.6001430615164844
+        },
+        {
+          "entry_time": 1796391000,
+          "exit_quote_raw_ms": 1796407369264,
+          "entry": 3639.44,
+          "exit": 3746.12,
+          "side": 1,
+          "reason": "target",
+          "price_bps": 293.12201877211834,
+          "net_r": 15.009859154930018
+        },
+        {
+          "entry_time": 1796640300,
+          "exit_quote_raw_ms": 1796658299897,
+          "entry": 3769.24,
+          "exit": 3762.09,
+          "side": -1,
+          "reason": "timeout",
+          "price_bps": 18.969341299571365,
+          "net_r": 0.5956006768188954
+        }
+      ],
+      "open_position": null
+    },
+    "rotation": {
+      "n": 1,
+      "price_pf": 0.0,
+      "mean_bps": -10.79430126812395,
+      "net_r": -1.0253807106598758,
+      "rejected": {},
+      "trades": [
+        {
+          "entry_time": 1796378400,
+          "exit_quote_raw_ms": 1796385931257,
+          "entry": 3640.81,
+          "exit": 3636.88,
+          "side": 1,
+          "reason": "stop",
+          "price_bps": -10.79430126812395,
+          "net_r": -1.0253807106598758
+        }
+      ],
+      "open_position": null
+    }
+  },
+  "notes": [
+    "Broker wall clock mapping inherited from original V8; provenance checked separately.",
+    "Quote-side simulation, not actual fills. No market impact or queue modelling.",
+    "Tick-count bar volume differs from MT5 volume; first 96 bars are warmup.",
+    "Fixed original strategy, no threshold tuning.",
+    "Incomplete end trades remain open."
+  ]
+}
